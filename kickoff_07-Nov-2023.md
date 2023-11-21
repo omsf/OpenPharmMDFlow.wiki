@@ -6,6 +6,13 @@
 1. Review project goals (30 mins)
 1. Identification of team members and assignments (10 mins) optional
 
+### Attendees
+1. Mike
+1. Stephen
+1. Steven
+1. Amjad
+1. Cameron
+
 ### Meeting notes
 
 * Need to keep in mind different applications while developing the pipeline. An example is: we refine crystal structure (lattice parameters) from powder pattern, i.e. Rietveld refinement. Currently use TOPAZ. Input: starting crystal (simulated), experimental .xy powder pattern data. Output: best fit to that data. But what do we need to do to use openMM instead 
