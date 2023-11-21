@@ -2,6 +2,13 @@
 1. Housekeeping and setting up github for files and project management. Can we start populating objectives in github?  (15 mins)
 1. Continue review of objectives (45 mins)
 
+### Attendees
+1. Mike
+1. Stephen
+1. Steven
+1. Amjad
+1. Cameron
+
 ### Meeting notes
 
 * Started project board temporaily in Mike's private repo. Will move to openFF org probably.
