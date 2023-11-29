@@ -11,8 +11,7 @@
 
 ### Meeting notes
 * Since Cameron is not able to make it to the meeting, we will skip Agenda item 2 and go on to item3 for large molecules
-* The team wrote the [first user story](https://github.com/mikemhenry/OpenPharmMDFlow/issues/18) for the large molecule space. 
+* The team wrote the [first user story](https://github.com/mikemhenry/OpenPharmMDFlow/issues/18) for the large molecule space. We will continue to build more user stories next week
 
 Action Items
 1. Upload existing code used to read cif files and parameterize - Cameron
-1. Send Mike a representative pdb file for a mAb and an excipient - Steven
