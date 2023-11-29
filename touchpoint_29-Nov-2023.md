@@ -8,10 +8,9 @@
 1. Stephen
 1. Steven
 1. Ankit
-1. Cameron
 
 ### Meeting notes
-
+* Since Cameron is not able to make it to the meeting, we will skip Agenda item 2 and go on to item3 for large molecules
 
 
 Action Items
