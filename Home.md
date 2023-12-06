@@ -1,3 +1,3 @@
 Welcome to the OpenPharmMDFlow wiki!
 
-* [Meeting Minutes](meeting_minutes)
+* [Meeting Minutes](Meeting-Minutes)
