@@ -15,3 +15,4 @@
 
 ### Action Items
 1. Create a pull request for the existing Martini code into examples folder in the root folder - Stephen
+1. Talk to Matt Thomson (interchange) about the feasibility of implementing Martini for openmm  - Mike
