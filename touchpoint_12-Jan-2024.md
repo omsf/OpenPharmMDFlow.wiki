@@ -11,7 +11,7 @@
 
 ### Meeting notes
 * We discussed about the automation in github for user stories and how the issues get moved around in the project board. We also talked about labeling the sub user stories based on the parent user story so that we can easily look up sub user stories related to the parent
-* Mike is currently implementing the mini MVP and is looking into cif file reading
+* Mike is currently implementing the mini MVP and is looking into cif file reading (https://github.com/omsf/OpenPharmMDFlow/issues/28)
 
 ### Action Items
 1. Talk to Matt Thomson (interchange) about the feasibility of implementing Martini for openmm  - Mike
