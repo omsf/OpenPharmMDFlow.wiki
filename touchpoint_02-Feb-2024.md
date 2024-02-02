@@ -13,7 +13,7 @@
 
 ### Meeting notes
 * Yilin and Kaushik joined the meeting for the first time. They use Orion for most of their MD workflows. If our package can be compatible with Orion, the work will get more use within BMS. Their main motivation is to integrate the Bespoke capability into the openFE workflow. Kaushik or Yilin will create a user story for this
-* 
+* We reviewed the progress on the mini MVP. The mini MVP will read a molecule from the CIF file, parametrize the FF, build a system, run MD and do basic analytics. The goal is to have the simplest system which works on different compute environments and has all the safety features like testing etc built in. Mike showed that he added the testing framework which currently just tests the import of the python package. Next week he will be adding in the cif reader and test cases for it. BMS will have to test the code on their compute infrastructures (clusters in DPD and Discovery, and rescale)
 
 ### Action Items
 1. Accept Github invite - Mike, Ankit
