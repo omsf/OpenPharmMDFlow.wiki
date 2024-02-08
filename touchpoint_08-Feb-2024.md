@@ -12,7 +12,8 @@
 ### Meeting notes
 * Cameron added the cif files for testing the cif reader
 * CIF reader would return an openFF topology. We will then test the output of the reader by building a super cell and checking if the minimized energy is comparable for different input cif file formats for the same crystal structure
-* We realized that [QUBE FF](https://blogs.ncl.ac.uk/danielcole/qube-force-field/) may not be exactly ported into [openFF Bespoke Fit](https://docs.openforcefield.org/projects/bespokefit/en/latest/users/theory.html) 
+* We realized that [QUBE FF](https://blogs.ncl.ac.uk/danielcole/qube-force-field/) may not be exactly ported into [openFF Bespoke Fit](https://docs.openforcefield.org/projects/bespokefit/en/latest/users/theory.html)
+* Mike has not been able to write any code yet, but is more free now to start coding
 
 ### Action Items
 1. Accept Github invite - Mike, Ankit
