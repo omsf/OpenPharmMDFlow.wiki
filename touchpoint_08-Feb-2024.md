@@ -18,3 +18,4 @@
 ### Action Items
 1. Accept Github invite - Mike, Ankit
 1. Create a new user story for Bespoke FF integration with OpenFE workflow - Yilin, Kaushik
+1. Remove link to BMS git from readme - Stephen 
