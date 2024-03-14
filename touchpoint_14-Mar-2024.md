@@ -15,6 +15,7 @@
 * Mike implemented CI framework. The tests do not pass now because of a dependency called codciftosdf
 * Mike also demo'd the mini mvp notebook for small molecules where a molecule was read from a cif file and an amorphous box was filled and simulated using openMM
 * We also went through the doc page with installation instruction
+* We decided it would be good to thoroughly test out this mini mvp on different environments and cases before moving on to including the CG stuff in the package
 
 ### Action Items
 1. Create a new user story for Bespoke FF integration with OpenFE workflow - Yilin, Kaushik
