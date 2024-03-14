@@ -8,9 +8,14 @@
 1. Stephen
 1. Cameron
 1. Steven
+1. Amjad
 
 ### Meeting notes
-* openFF has a need to read cif format. mmcif and pbdx has sub formats of cif. They don't want to guess bond order.
+* Stephen brought up the proposal to build a slide deck to review the project for internal review
+* Mike implemented CI framework. The tests do not pass now because of a dependency called codciftosdf
+* Mike also demo'd the mini mvp notebook for small molecules where a molecule was read from a cif file and an amorphous box was filled and simulated using openMM
+* We also went through the doc page with installation instruction
 
 ### Action Items
 1. Create a new user story for Bespoke FF integration with OpenFE workflow - Yilin, Kaushik
+1. Create slides with roadmap and where we are at - Mike
