@@ -6,7 +6,6 @@
 ### Attendees
 1. Mike
 1. Stephen
-1. Cameron
 1. Steven
 1. Amjad
 
