@@ -11,11 +11,9 @@
 1. Amjad
 
 ### Meeting notes
-* Stephen brought up the proposal to build a slide deck to review the project for internal review
-* Mike implemented CI framework. The tests do not pass now because of a dependency called codciftosdf
-* Mike also demo'd the mini mvp notebook for small molecules where a molecule was read from a cif file and an amorphous box was filled and simulated using openMM
-* We also went through the doc page with installation instruction
-* We decided it would be good to thoroughly test out this mini mvp on different environments and cases before moving on to including the CG stuff in the package
+* Long discussion on open source vs. close source tools for MD discussion for the slide deck
+* Mike is working on creating a package for codciftosdf in conda-forge. We may have the mini MVP for testing in a few weeks
+* We discussed what to do for the CG mini MVP and we agreed it would be good to keep the mvp simple and focus on the issue of the protein collapsing in on itself
 
 ### Action Items
 1. Create a new user story for Bespoke FF integration with OpenFE workflow - Yilin, Kaushik
