@@ -12,6 +12,7 @@
 
 ### Meeting notes
 * Mike is still working on packaging the cod tool. It has several dependencies such as perl modules.
+* We did the walk though of the mini mvp example notebook covering packing and force field setting
 * Currently the packing is a wrapper to packmol implemented in interchange. This is already a means to reduce the amount of code we need to write for packing boxes. During testing we will check if this does not meet any of our needs (e.g. slabs) and see what needs to be added. We identified a few common use cases:
   * small molecules
     * slab (xstal with given face exposed z, xy pbc, what to "fill" z plane at given density, no fractional mols (if com is inside slab, generate). Packages that do slab generation: pymatgen, atomic simulation env (ase)
