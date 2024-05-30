@@ -10,11 +10,10 @@
 1. Amjad
 
 ### Meeting notes
-* Mike showed the draft slides and shared it with Stephen to be shared with rest of the team
-* Mike shared some literature review on Martini (e.g. Gō-Martini). The plan is to get a bare minimum code working and send it to us to test on  our end
+* Mike 
 
 
 ### Action Items
 1. Create a new user story for Bespoke FF integration with OpenFE workflow - Yilin, Kaushik, Stephen (to follow up)
-1. Create slides with roadmap and where we are at - Mike
+1. Work on the slides - Team
 1. Lit review on Martini CG and charge models - Mike
