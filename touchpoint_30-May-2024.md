@@ -10,7 +10,8 @@
 1. Amjad
 
 ### Meeting notes
-* Mike 
+* Mike faced an error with NIST mAb. Amjad sent out a fixed mAb file. The original error is fixed, but we have a new error
+* 
 
 
 ### Action Items
