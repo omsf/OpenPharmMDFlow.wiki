@@ -8,9 +8,11 @@
 1. Stephen
 1. Steven
 1. Amjad
+1. Cameron
 
 ### Meeting notes
-* Mike faced an error with NIST mAb. Amjad sent out a fixed mAb file. The original error is fixed, but now the system runs out of memory during martinize. We tried running the nist mab in Stephen's laptop where internal mAb martinize worked before. We encountered the same issue with the nist mAb. The BMS team will work offline on this problem and provide a good mAb to Mike
+* The team worked on identifying and resolved two issues with PDBs (unique chain IDs and capping ends). For unique chain IDS, we needed to enable the option in MOE while generating PDB, but the capping required to be run through a gromacs command
+* 
 
 
 ### Action Items
