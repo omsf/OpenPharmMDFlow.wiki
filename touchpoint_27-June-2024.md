@@ -12,7 +12,7 @@
 
 ### Meeting notes
 * The team worked on identifying and resolved two issues with PDBs (unique chain IDs and capping ends). For unique chain IDS, we needed to enable the option in MOE while generating PDB, but the capping required to be run through a gromacs command
-* The team decided to avoid the NIST mAb since it has too much experimental info in PDB making the homology model non-standard for martinize. When we tried using Humera structure it was able to coarse grain it. We also decided to add an ML based structure predictor in the pipeline
+* The team decided to avoid the NIST mAb since it has too much experimental info in PDB making the homology model non-standard for martinize. When we tried using Humera structure (from [KEGG](https://www.genome.jp/kegg/)) it was able to coarse grain it. We also decided to add an ML based structure predictor in the pipeline
 
 
 ### Action Items
