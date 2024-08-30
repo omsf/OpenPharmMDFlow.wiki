@@ -1,4 +1,5 @@
-* [Weekly touchpoint 27-June-2024](touchpoint_27-June-2024)
+* [Weekly touchpoint 29-Aug-2024](touchpoint_29-Aug-2024)
+* [Weekly touchpoint 27-Jun-2024](touchpoint_27-June-2024)
 * [Weekly touchpoint 30-May-2024](touchpoint_30-May-2024)
 * [Weekly touchpoint 02-May-2024](touchpoint_02-May-2024)
 * [Weekly touchpoint 04-Apr-2024](touchpoint_04-Apr-2024)
