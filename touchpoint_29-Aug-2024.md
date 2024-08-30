@@ -25,3 +25,6 @@
 1. Follow up on temperature scale from openMM+Martini - Mike
 1. Post question on Martini email group about modeling mABs - Mike
 1. Send name of library for antibody structure prediction - Stephen
+1. Create a new user story for Bespoke FF integration with OpenFE workflow - Yilin, Kaushik, Stephen (to follow up)
+1. Work on the slides - Team
+1. Lit review on Martini CG and charge models - Mike
