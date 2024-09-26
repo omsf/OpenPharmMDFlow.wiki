@@ -12,9 +12,12 @@
 ### Meeting notes
 * Planning for hackathon: Mike has a trip planned for the week of Jan 27 2025. We could plan to combine with this trip. He could add days around it.
 * Code would be ready for hackathon by Oct 10. We could plan a virtual hackathon to make sure code runs BMS infra.
+* We discussed about the a paper that used the go method to parameterize the mAb without using the harmonic bonds. This was necessary for this paper since they were modeling the aggregation of mAbs at the oil/water interface. We agreed the go method might be the best way to get the Martini model to work for our molecules. Mike will write the code to run the go method on our test mAb
 
 
 ### Action Items
+1. Run go method for test mAb - Mike
+1. Send placeholder for hackathon in Feb 3,4,5 - Stephen
 1. Contract renewal options - Stephen
 1. Find date for virtual hackathon after Oct 10 - Stephen
 1. Put lit review slides in discussion board
