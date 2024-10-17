@@ -10,19 +10,20 @@
 1. Amjad
 
 ### Meeting notes
-* Planning for hackathon: Mike has a trip planned for the week of Jan 27 2025. We could plan to combine with this trip. He could add days around it.
-* Code would be ready for hackathon by Oct 10. We could plan a virtual hackathon to make sure code runs BMS infra.
-* We discussed about the a paper(https://doi.org/10.1063/5.0207959) that used the go method to parameterize the mAb without using the harmonic bonds. This was necessary for this paper since they were modeling the aggregation of mAbs at the oil/water interface. We agreed the go method might be the best way to get the Martini model to work for our molecules. Mike will write the code to run the go method on our test mAb
+* Gromacs simulation had an error due to code template that was used. Mike has paused this activity. To be in followed up in future
+* We finalized the hackathon date for the physical one. Need to send Mike details to plan the trip
+* Mike is making sure we have enough code to start a virtual hackathon. He is working on fixing up Bespoke Fit into the code base since it is a high priority. Good news is he has made some progress getting the code to run without errors. Working on CI to work for Bespoke fit. We will plan for this in a month's time.
+* Mike posted a question on mAb modeling in Martini discussion board in [github](https://github.com/orgs/Martini-Force-Field-Initiative/discussions/13)
 
 
 ### Action Items
-1. Run go method for test mAb - Mike
-1. Send placeholder for hackathon in Feb 3,4,5 - Stephen
-1. Contract renewal options - Stephen
+1. Send Mike address for booking hotel - Stephen
 1. Find date for virtual hackathon after Oct 10 - Stephen
-1. Put lit review slides in discussion board
-1. Follow up on temperature scale from openMM+Martini/check with Gromacs simulation - Mike
-1. Post question on Martini email group about modeling mABs - Mike
+1. Put lit review slides in discussion board - Mike
+1. Lit review on Martini CG and charge models - Amjad
+1. Post question on Martini email group about modeling mABs - Waiting for answer - Mike
 1. Create a new user story for Bespoke FF integration with OpenFE workflow - Yilin, Kaushik, Stephen (to follow up)
 1. Work on the slides - Team
-1. Lit review on Martini CG and charge models - Amjad
+
+1. Run go method for test mAb - Mike
+1. Follow up on temperature scale from openMM+Martini/check with Gromacs simulation - Mike
