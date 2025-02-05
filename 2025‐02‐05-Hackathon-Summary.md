@@ -20,7 +20,7 @@
     * Support building small mol systems, like co-xstal
       * slabs, interfaces 
   * Easy things
-    * Support easy species ratio for given pH (phcacl) 
+    * Support easy species ratio for given pH (phcacl), given species with charges, n total, pKa, figure out ratios
  
 
 
