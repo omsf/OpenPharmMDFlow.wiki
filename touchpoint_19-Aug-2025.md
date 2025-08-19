@@ -25,4 +25,6 @@
 
 
 ### Action Items
-1. 
+1. Ask if nvidia container runtime is available so that the docker images can access the GPU. Can I pass in the docker image uri, can the environment start up with the image? - Stephen
+1. Build a test docker image to test the workflow using Docker - Mike
+1. Assign partial charges to the CAP polymer using naggle - Mike
